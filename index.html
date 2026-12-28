@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
-  <title>行動選択に関するアンケート</title>
+  <title>シーングラフ実験へのご協力のお願い</title>
   <style>
     :root { color-scheme: light; font-family: system-ui, sans-serif; color: #172638; background: #f3f6fa; }
     body { margin: 0; padding: 12vh 1.25rem 3rem; font-size: 1rem; line-height: 1.8; }
@@ -22,7 +22,7 @@
 </head>
 <body>
   <main>
-    <h1>行動選択に関するアンケート</h1>
+    <h1>シーングラフ実験へのご協力のお願い</h1>
     <p id="status" role="status" aria-live="polite">Googleフォームへ移動しています。</p>
     <button id="start" type="button" hidden>もう一度開く</button>
     <p id="fallback" hidden><a id="form-link" rel="noreferrer">フォームを直接開く</a></p>
@@ -31,7 +31,20 @@
   </main>
   <script>
   'use strict';
-  const BUNDLE = {"release": "HM_P5_COMPARISON", "hash": "803ae4e049413ee1d36128650a3f7f3f112abf789237621d6e4272997171b04a", "forms": [{"id": "G01_O01", "url": "https://docs.google.com/forms/d/e/1FAIpQLSeZ101QivxHCZ_p1Q9p-N3D9nawo5B1tH2bXZlf86cOs1gf8Q/viewform"}, {"id": "G01_O02", "url": "https://docs.google.com/forms/d/e/1FAIpQLSfwpkuG8yoKNcdghoWCHMwRyWSeOBlfpJgroEB25jTWKiYOkg/viewform"}, {"id": "G01_O03", "url": "https://docs.google.com/forms/d/e/1FAIpQLSd57osI8Qi_sCVZ8AxiFXF_IUc_lSDlmyFEnNmu8xuCh3B4Jg/viewform"}, {"id": "G01_O04", "url": "https://docs.google.com/forms/d/e/1FAIpQLSeHNY_zb4kjHnkyGI712QQs3F7AubVGLVCh6AUO_68jfsZcWQ/viewform"}, {"id": "G01_O05", "url": "https://docs.google.com/forms/d/e/1FAIpQLSdmffjZuT52YNUVeVz4-P-90B7wrve55g3-cwuRVqwRPgGVkA/viewform"}, {"id": "G01_O06", "url": "https://docs.google.com/forms/d/e/1FAIpQLSdCMsP9b9q2XWsrBtdxgeWH2gwVsHIr3hMWKTj-S8m8sJdmRw/viewform"}, {"id": "G01_O07", "url": "https://docs.google.com/forms/d/e/1FAIpQLSdAhg_yYDhKFWAnFqFVtnp0V6NXsE4yTcTbPoYsI5jJ1Rcq4A/viewform"}, {"id": "G01_O08", "url": "https://docs.google.com/forms/d/e/1FAIpQLSf_OEPh43DCqLIBWU4qvkie6WMkeuGzx3AvqzLEMfIM-0N_4A/viewform"}, {"id": "G01_O09", "url": "https://docs.google.com/forms/d/e/1FAIpQLSe5LyvTaeb6GQqdcR-EcX6WzVVL8o7YkARFP35LrXlko4KO5g/viewform"}, {"id": "G01_O10", "url": "https://docs.google.com/forms/d/e/1FAIpQLSecl3RlqHiVCabii5jdyLGR220V26RapWxcSiyfL0Iio4CqCg/viewform"}, {"id": "G01_O11", "url": "https://docs.google.com/forms/d/e/1FAIpQLScZRbW-WHfK84ZJtkgym-ibO357o5duolu60ykhm356ltekwQ/viewform"}, {"id": "G01_O12", "url": "https://docs.google.com/forms/d/e/1FAIpQLSfaKn1tJADYy46_zhTZ4bHogDDZzuJXHR38BqNlsHvJdBhhcA/viewform"}, {"id": "G02_O01", "url": "https://docs.google.com/forms/d/e/1FAIpQLSdqZ9gocKfsN4IJ0grfV8XZj31LbXhVuJbnTFzC8epCwzt9ZQ/viewform"}, {"id": "G02_O02", "url": "https://docs.google.com/forms/d/e/1FAIpQLSf3lwtLsjbgUlVFpq3rxDdvFaVwEB3ljz0C7Nl7g5opTzgoMw/viewform"}, {"id": "G02_O03", "url": "https://docs.google.com/forms/d/e/1FAIpQLSeWt4h5Cdi0sI52Jb_pn2uGQ4dpco5n_SKzD9Hd_pO9gyEEBA/viewform"}, {"id": "G02_O04", "url": "https://docs.google.com/forms/d/e/1FAIpQLSd4sIfHzks9bqssIVJXhBmpyZZi6Xt8hgJnhTv5S6d1fxwoTQ/viewform"}, {"id": "G02_O05", "url": "https://docs.google.com/forms/d/e/1FAIpQLSc4PbK7ZBoo1yVBpiNHK7-xpbZTGju15I_49mnA6My1R9M5yA/viewform"}, {"id": "G02_O06", "url": "https://docs.google.com/forms/d/e/1FAIpQLSc6-MdxDoOm4Y1jVID00reHvbuavaMp7AjWa2G51CaKflNfxw/viewform"}, {"id": "G02_O07", "url": "https://docs.google.com/forms/d/e/1FAIpQLSeKCjKagYUdWnO52_WENXbm6nNIhwfDvmrfwYAXoVGomBY9mw/viewform"}, {"id": "G02_O08", "url": "https://docs.google.com/forms/d/e/1FAIpQLSf7U94_2bAuYQO43Umn-NVJuLdQX8Oe9rcOQBRBeXfe80RRDw/viewform"}, {"id": "G02_O09", "url": "https://docs.google.com/forms/d/e/1FAIpQLScM2UW2Kyo0TMND7YbLIlD4db8BVu3vDvLKxHGSlNPB-6cyFg/viewform"}, {"id": "G02_O10", "url": "https://docs.google.com/forms/d/e/1FAIpQLSeidkKCbxLt4uqb4V7Glc8v9WE84jAal9B7xeucZhc0aeKCsw/viewform"}, {"id": "G02_O11", "url": "https://docs.google.com/forms/d/e/1FAIpQLSej4mXx5KJwl0WMQNdz74Gux8IVOouELtyYTm9FBc3U7_sXSA/viewform"}, {"id": "G02_O12", "url": "https://docs.google.com/forms/d/e/1FAIpQLSdabacqHX3Y8_7p9WpaHrjiL3U1HSCozvPqpS6fazuwLPmTPw/viewform"}]};
+  const BUNDLE = {
+    "release": "scene-graph",
+    "hash": "4055ac39ef0f3cf045c2b04f50666fad29d12a47a4ac475b2c63cbc81531a32d",
+    "forms": [
+      {
+        "id": "scene-graph-1",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSeimgJUT2rY7Uq1VU8VuDBNKZDO4KMgmmzNWaw-cRZPbsNtrA/viewform?usp=publish-editor"
+      },
+      {
+        "id": "scene-graph-2",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSfl9xmPhafPBPpWgVYP1Yt4OceteY3raF2fokAYaZGZcZdmrw/viewform?usp=publish-editor"
+      }
+    ]
+  };
   const STORAGE_KEY = 'hm-survey-assignment:' + BUNDLE.release + ':' + BUNDLE.hash;
   let assigned = null;
 
